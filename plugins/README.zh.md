@@ -16,7 +16,7 @@
 
 > 请读取 `https://github.com/Missher12/Missher-DeepseekHarness-Desktop/blob/main/plugins/install-set.json`，
 > 在我当前使用的 DSH 中，一次完成清单内全部 12 个公开插件的安装或更新。
-> 先查询各仓库最新已发布的 Release；有兼容新版且包含正确包名的 `.tgz` 时优先使用新版，
+> 先查询各仓库最新的正式 Release；有兼容新版且包含正确包名的 `.tgz` 时优先使用新版，
 > 否则使用清单中已核对的安装包。核对包名、版本和宿主兼容性；Memory 沿用当前原生发行系列。
 > 优先使用宿主原生插件管理接口，在原插件实例上更新，保留配置、会话、记忆和学习数据。
 > 已安装同版或更新版本的插件保留，不重复安装或降级；不要安装私有的 Media@Missher Ego。
@@ -50,7 +50,7 @@
 
 | 插件 | 用途 | 访问 | 发布版本 |
 | --- | --- | --- | --- |
-| [Memory Native · 记忆系统](https://github.com/Missher12/Missher-DSH-Memory-Native) | 跨会话记忆、检索和来源追溯 | 公开 | [1.10.5-native.20261126-local.304](https://github.com/Missher12/Missher-DSH-Memory-Native/releases/tag/v1.10.5-native.20261126-local.304) |
+| [Memory Native · 记忆系统](https://github.com/Missher12/Missher-DSH-Memory-Native) | 跨会话记忆、检索和来源追溯 | 公开 | [1.10.5](https://github.com/Missher12/Missher-DSH-Memory-Native/releases/tag/v1.10.5) |
 | [上下文管理](https://github.com/Missher12/Missher-DSH-Context-Manager) | 上下文、用量与请求前、空闲压缩 | 公开 | [1.0.12](https://github.com/Missher12/Missher-DSH-Context-Manager/releases/tag/v1.0.12) |
 | [使用统计](https://github.com/Missher12/Missher-DSH-Usage-Statistics) | 跨会话用量、活动和排行 | 公开 | [1.0.2](https://github.com/Missher12/Missher-DSH-Usage-Statistics/releases/tag/v1.0.2) |
 | [输出外观](https://github.com/Missher12/Missher-DSH-Output-Renderer) | 回答布局、思考与工具详情、字号和流式效果 | 公开 | [1.0.7](https://github.com/Missher12/Missher-DSH-Output-Renderer/releases/tag/v1.0.7) |

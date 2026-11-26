@@ -16,7 +16,7 @@ Give an agent the main repository URL and the prompt below. The [public install 
 
 > Read `https://github.com/Missher12/Missher-DeepseekHarness-Desktop/blob/main/plugins/install-set.json`.
 > Install or update all 12 public plugins in my current DSH installation in this chat.
-> Check each repository for newer published Releases with a matching `.tgz`; prefer a newer Host-compatible release,
+> Check each repository for newer stable Releases with a matching `.tgz`; prefer a newer Host-compatible release,
 > otherwise use the verified package listed. Check package identities and versions; keep Memory on its current native release line.
 > Prefer the Host's native plugin manager and update existing instances while preserving settings, sessions, memory and learning data.
 > Keep the same or newer installed versions without reinstalling or downgrading. Exclude private Media@Missher Ego.
@@ -50,7 +50,7 @@ Each plugin repository includes an illustrated usage guide with steps, examples,
 
 | Plugin | Purpose | Access | Release |
 | --- | --- | --- | --- |
-| [Memory Native](https://github.com/Missher12/Missher-DSH-Memory-Native) | Cross-session memory, search and source-linked recall | Public | [1.10.5-native.20261126-local.304](https://github.com/Missher12/Missher-DSH-Memory-Native/releases/tag/v1.10.5-native.20261126-local.304) |
+| [Memory Native](https://github.com/Missher12/Missher-DSH-Memory-Native) | Cross-session memory, search and source-linked recall | Public | [1.10.5](https://github.com/Missher12/Missher-DSH-Memory-Native/releases/tag/v1.10.5) |
 | [Context Manager](https://github.com/Missher12/Missher-DSH-Context-Manager) | Context, usage, pre-request and idle compaction | Public | [1.0.12](https://github.com/Missher12/Missher-DSH-Context-Manager/releases/tag/v1.0.12) |
 | [Usage Statistics](https://github.com/Missher12/Missher-DSH-Usage-Statistics) | Cross-session usage, activity and rankings | Public | [1.0.2](https://github.com/Missher12/Missher-DSH-Usage-Statistics/releases/tag/v1.0.2) |
 | [Output Renderer](https://github.com/Missher12/Missher-DSH-Output-Renderer) | Reading layouts, reasoning and tool details, typography and streaming effects | Public | [1.0.7](https://github.com/Missher12/Missher-DSH-Output-Renderer/releases/tag/v1.0.7) |

@@ -76,11 +76,11 @@
     {
       "id": "@missher/dsh-memory",
       "name": "Missher-DSH-Memory-Native",
-      "version": "1.10.5-native.20261126-local.304",
+      "version": "1.10.5",
       "repository": "https://github.com/Missher12/Missher-DSH-Memory-Native",
-      "releaseTag": "v1.10.5-native.20261126-local.304",
-      "release": "https://github.com/Missher12/Missher-DSH-Memory-Native/releases/tag/v1.10.5-native.20261126-local.304",
-      "download": "https://github.com/Missher12/Missher-DSH-Memory-Native/releases/download/v1.10.5-native.20261126-local.304/dsh-memory-1.10.5-native.20261126-local.304.tgz"
+      "releaseTag": "v1.10.5",
+      "release": "https://github.com/Missher12/Missher-DSH-Memory-Native/releases/tag/v1.10.5",
+      "download": "https://github.com/Missher12/Missher-DSH-Memory-Native/releases/download/v1.10.5/dsh-memory-1.10.5.tgz"
     },
     {
       "id": "@missher/dsh-dashboard",
