@@ -4,11 +4,11 @@
     {
       "id": "@missher/dsh-context-manager",
       "name": "Missher-DSH-Context-Manager",
-      "version": "1.0.12",
+      "version": "1.0.13",
       "repository": "https://github.com/Missher12/Missher-DSH-Context-Manager",
-      "releaseTag": "v1.0.12",
-      "release": "https://github.com/Missher12/Missher-DSH-Context-Manager/releases/tag/v1.0.12",
-      "download": "https://github.com/Missher12/Missher-DSH-Context-Manager/releases/download/v1.0.12/missher-dsh-context-manager-1.0.12.tgz"
+      "releaseTag": "v1.0.13",
+      "release": "https://github.com/Missher12/Missher-DSH-Context-Manager/releases/tag/v1.0.13",
+      "download": "https://github.com/Missher12/Missher-DSH-Context-Manager/releases/download/v1.0.13/missher-dsh-context-manager-1.0.13.tgz"
     },
     {
       "id": "@missher/dsh-usage-statistics",
@@ -31,11 +31,11 @@
     {
       "id": "@missher/dsh-superagent",
       "name": "Missher-DSH-Superagent",
-      "version": "1.15.35",
+      "version": "1.15.36",
       "repository": "https://github.com/Missher12/Missher-DSH-Superagent",
-      "releaseTag": "v1.15.35",
-      "release": "https://github.com/Missher12/Missher-DSH-Superagent/releases/tag/v1.15.35",
-      "download": "https://github.com/Missher12/Missher-DSH-Superagent/releases/download/v1.15.35/missher-dsh-superagent-1.15.35.tgz"
+      "releaseTag": "v1.15.36",
+      "release": "https://github.com/Missher12/Missher-DSH-Superagent/releases/tag/v1.15.36",
+      "download": "https://github.com/Missher12/Missher-DSH-Superagent/releases/download/v1.15.36/missher-dsh-superagent-1.15.36.tgz"
     },
     {
       "id": "@missher/dsh-output-renderer",
@@ -103,11 +103,11 @@
     {
       "id": "dsh-windows-guard",
       "name": "Guard",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "repository": "https://github.com/Missher12/Guard",
-      "releaseTag": "v0.6.1",
-      "release": "https://github.com/Missher12/Guard/releases/tag/v0.6.1",
-      "download": "https://github.com/Missher12/Guard/releases/download/v0.6.1/dsh-windows-guard-0.6.1.tgz"
+      "releaseTag": "v0.6.2",
+      "release": "https://github.com/Missher12/Guard/releases/tag/v0.6.2",
+      "download": "https://github.com/Missher12/Guard/releases/download/v0.6.2/dsh-windows-guard-0.6.2.tgz"
     }
   ]
 }

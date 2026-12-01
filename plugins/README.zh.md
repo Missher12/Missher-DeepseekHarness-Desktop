@@ -51,17 +51,17 @@
 | 插件 | 用途 | 访问 | 发布版本 |
 | --- | --- | --- | --- |
 | [Memory Native · 记忆系统](https://github.com/Missher12/Missher-DSH-Memory-Native) | 跨会话记忆、检索和来源追溯 | 公开 | [1.10.5](https://github.com/Missher12/Missher-DSH-Memory-Native/releases/tag/v1.10.5) |
-| [上下文管理](https://github.com/Missher12/Missher-DSH-Context-Manager) | 上下文、用量与请求前、空闲压缩 | 公开 | [1.0.12](https://github.com/Missher12/Missher-DSH-Context-Manager/releases/tag/v1.0.12) |
+| [上下文管理](https://github.com/Missher12/Missher-DSH-Context-Manager) | 上下文、用量与请求前、空闲压缩 | 公开 | [1.0.13](https://github.com/Missher12/Missher-DSH-Context-Manager/releases/tag/v1.0.13) |
 | [使用统计](https://github.com/Missher12/Missher-DSH-Usage-Statistics) | 跨会话用量、活动和排行 | 公开 | [1.0.2](https://github.com/Missher12/Missher-DSH-Usage-Statistics/releases/tag/v1.0.2) |
 | [输出外观](https://github.com/Missher12/Missher-DSH-Output-Renderer) | 回答布局、思考与工具详情、字号和流式效果 | 公开 | [1.0.7](https://github.com/Missher12/Missher-DSH-Output-Renderer/releases/tag/v1.0.7) |
 | [会话桥接](https://github.com/Missher12/Missher-DSH-Session-Bridge) | 会话 ID、跨会话投递、临时工作区与归档会话管理 | 公开 | [1.0.12](https://github.com/Missher12/Missher-DSH-Session-Bridge/releases/tag/v1.0.12) |
 | [思考强度](https://github.com/Missher12/Missher-DSH-Reasoning-Effort) | 模型支持的思考档位与行内控制 | 公开 | [1.0.12](https://github.com/Missher12/Missher-DSH-Reasoning-Effort/releases/tag/v1.0.12) |
 | [Project Ops · 项目工作区](https://github.com/Missher12/Missher-DSH-Project-Ops) | 项目任务与文件、产物预览和定位 | 公开 | [1.0.7](https://github.com/Missher12/Missher-DSH-Project-Ops/releases/tag/v1.0.7) |
-| [Superagent · 项目任务](https://github.com/Missher12/Missher-DSH-Superagent) | 派出项目任务，查看进度并继续跟进 | 公开 | [1.15.35](https://github.com/Missher12/Missher-DSH-Superagent/releases/tag/v1.15.35) |
+| [Superagent · 项目任务](https://github.com/Missher12/Missher-DSH-Superagent) | 派出项目任务，查看进度并继续跟进 | 公开 | [1.15.36](https://github.com/Missher12/Missher-DSH-Superagent/releases/tag/v1.15.36) |
 | [Focus · 执行增强](https://github.com/Missher12/Missher-DSH-Focus) | 研究、写作、数据、文件和应用任务，保留开发专用流程 | 公开 | [0.6.1](https://github.com/Missher12/Missher-DSH-Focus/releases/tag/v0.6.1) |
 | [工作仪表盘](https://github.com/Missher12/Missher-DSH-Dashboard) | 会话状态、Token 趋势、目标进度与 Superagent 概览 | 公开 | [0.4.5](https://github.com/Missher12/Missher-DSH-Dashboard/releases/tag/v0.4.5) |
 | [MSE · 持久学习](https://github.com/Missher12/Missher-MSE-Learning) | 长期纠错、失败经验与学习整理 | 公开 | [1.5.0](https://github.com/Missher12/Missher-MSE-Learning/releases/tag/v1.5.0) |
-| [Guard](https://github.com/Missher12/Guard) | Windows/macOS shell 检查、可靠文件批处理与办公文档操作 | 公开；Windows 和 macOS | [0.6.1](https://github.com/Missher12/Guard/releases/tag/v0.6.1) |
+| [Guard](https://github.com/Missher12/Guard) | Windows/macOS shell 检查、可靠文件批处理与办公文档操作 | 公开；Windows 和 macOS | [0.6.2](https://github.com/Missher12/Guard/releases/tag/v0.6.2) |
 
 ## Media@Missher
 
