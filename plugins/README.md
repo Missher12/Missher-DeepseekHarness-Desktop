@@ -50,7 +50,7 @@ Each plugin repository includes an illustrated usage guide with steps, examples,
 
 | Plugin | Purpose | Access | Release |
 | --- | --- | --- | --- |
-| [Memory Native](https://github.com/Missher12/Missher-DSH-Memory-Native) | Cross-session memory, search and source-linked recall | Public | [1.10.5](https://github.com/Missher12/Missher-DSH-Memory-Native/releases/tag/v1.10.5) |
+| [Memory Native](https://github.com/Missher12/Missher-DSH-Memory-Native) | Cross-session memory, search and source-linked recall | Public | [1.12.0](https://github.com/Missher12/Missher-DSH-Memory-Native/releases/tag/v1.12.0) |
 | [Context Manager](https://github.com/Missher12/Missher-DSH-Context-Manager) | Context, usage, pre-request and idle compaction | Public | [1.0.13](https://github.com/Missher12/Missher-DSH-Context-Manager/releases/tag/v1.0.13) |
 | [Usage Statistics](https://github.com/Missher12/Missher-DSH-Usage-Statistics) | Cross-session usage, activity and rankings | Public | [1.0.2](https://github.com/Missher12/Missher-DSH-Usage-Statistics/releases/tag/v1.0.2) |
 | [Output Renderer](https://github.com/Missher12/Missher-DSH-Output-Renderer) | Reading layouts, reasoning and tool details, typography and streaming effects | Public | [1.0.7](https://github.com/Missher12/Missher-DSH-Output-Renderer/releases/tag/v1.0.7) |
@@ -58,9 +58,9 @@ Each plugin repository includes an illustrated usage guide with steps, examples,
 | [Reasoning Effort](https://github.com/Missher12/Missher-DSH-Reasoning-Effort) | Supported reasoning levels and inline model controls | Public | [1.0.12](https://github.com/Missher12/Missher-DSH-Reasoning-Effort/releases/tag/v1.0.12) |
 | [Project Ops](https://github.com/Missher12/Missher-DSH-Project-Ops) | Project tasks and files, artifact previews and file locations | Public | [1.0.7](https://github.com/Missher12/Missher-DSH-Project-Ops/releases/tag/v1.0.7) |
 | [Superagent](https://github.com/Missher12/Missher-DSH-Superagent) | Dispatch project tasks, inspect progress and follow up | Public | [1.15.36](https://github.com/Missher12/Missher-DSH-Superagent/releases/tag/v1.15.36) |
-| [Focus](https://github.com/Missher12/Missher-DSH-Focus) | Research, writing, data, files and app tasks, with dedicated development workflows | Public | [0.6.1](https://github.com/Missher12/Missher-DSH-Focus/releases/tag/v0.6.1) |
+| [Focus](https://github.com/Missher12/Missher-DSH-Focus) | Research, writing, data, files and app tasks, with dedicated development workflows | Public | [0.6.2](https://github.com/Missher12/Missher-DSH-Focus/releases/tag/v0.6.2) |
 | [Dashboard](https://github.com/Missher12/Missher-DSH-Dashboard) | Session status, Token trends, goals and Superagent overview | Public | [0.4.5](https://github.com/Missher12/Missher-DSH-Dashboard/releases/tag/v0.4.5) |
-| [MSE Learning](https://github.com/Missher12/Missher-MSE-Learning) | Standing corrections, failure lessons and learning consolidation | Public | [1.5.0](https://github.com/Missher12/Missher-MSE-Learning/releases/tag/v1.5.0) |
+| [MSE Learning](https://github.com/Missher12/Missher-MSE-Learning) | Standing corrections, failure lessons and learning consolidation | Public | [1.5.3](https://github.com/Missher12/Missher-MSE-Learning/releases/tag/v1.5.3) |
 | [Guard](https://github.com/Missher12/Guard) | Windows/macOS shell checks, reliable file batches and Office document operations | Public; Windows and macOS | [0.6.2](https://github.com/Missher12/Guard/releases/tag/v0.6.2) |
 
 ## Media@Missher

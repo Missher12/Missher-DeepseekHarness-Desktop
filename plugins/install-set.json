@@ -67,20 +67,20 @@
     {
       "id": "@missher/dsh-focus",
       "name": "Missher-DSH-Focus",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "repository": "https://github.com/Missher12/Missher-DSH-Focus",
-      "releaseTag": "v0.6.1",
-      "release": "https://github.com/Missher12/Missher-DSH-Focus/releases/tag/v0.6.1",
-      "download": "https://github.com/Missher12/Missher-DSH-Focus/releases/download/v0.6.1/missher-dsh-focus-0.6.1.tgz"
+      "releaseTag": "v0.6.2",
+      "release": "https://github.com/Missher12/Missher-DSH-Focus/releases/tag/v0.6.2",
+      "download": "https://github.com/Missher12/Missher-DSH-Focus/releases/download/v0.6.2/missher-dsh-focus-0.6.2.tgz"
     },
     {
       "id": "@missher/dsh-memory",
       "name": "Missher-DSH-Memory-Native",
-      "version": "1.10.5",
+      "version": "1.12.0",
       "repository": "https://github.com/Missher12/Missher-DSH-Memory-Native",
-      "releaseTag": "v1.10.5",
-      "release": "https://github.com/Missher12/Missher-DSH-Memory-Native/releases/tag/v1.10.5",
-      "download": "https://github.com/Missher12/Missher-DSH-Memory-Native/releases/download/v1.10.5/dsh-memory-1.10.5.tgz"
+      "releaseTag": "v1.12.0",
+      "release": "https://github.com/Missher12/Missher-DSH-Memory-Native/releases/tag/v1.12.0",
+      "download": "https://github.com/Missher12/Missher-DSH-Memory-Native/releases/download/v1.12.0/dsh-memory-1.12.0.tgz"
     },
     {
       "id": "@missher/dsh-dashboard",
@@ -94,11 +94,11 @@
     {
       "id": "@missher/dsh-mse-learning",
       "name": "Missher-MSE-Learning",
-      "version": "1.5.0",
+      "version": "1.5.3",
       "repository": "https://github.com/Missher12/Missher-MSE-Learning",
-      "releaseTag": "v1.5.0",
-      "release": "https://github.com/Missher12/Missher-MSE-Learning/releases/tag/v1.5.0",
-      "download": "https://github.com/Missher12/Missher-MSE-Learning/releases/download/v1.5.0/missher-dsh-mse-learning-1.5.0.tgz"
+      "releaseTag": "v1.5.3",
+      "release": "https://github.com/Missher12/Missher-MSE-Learning/releases/tag/v1.5.3",
+      "download": "https://github.com/Missher12/Missher-MSE-Learning/releases/download/v1.5.3/missher-dsh-mse-learning-1.5.3.tgz"
     },
     {
       "id": "dsh-windows-guard",
