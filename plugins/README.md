@@ -63,6 +63,18 @@ Each plugin repository includes an illustrated usage guide with steps, examples,
 | [MSE Learning](https://github.com/Missher12/Missher-MSE-Learning) | Standing corrections, failure lessons and learning consolidation | Public | [1.5.3](https://github.com/Missher12/Missher-MSE-Learning/releases/tag/v1.5.3) |
 | [Guard](https://github.com/Missher12/Guard) | Windows/macOS shell checks, reliable file batches and Office document operations | Public; Windows and macOS | [0.6.2](https://github.com/Missher12/Guard/releases/tag/v0.6.2) |
 
+## Rust cores in local trials
+
+Five plugins use Rust for specific local operations in their DSH trial builds. Public installation packages are listed in each repository's Releases and in the [bulk install manifest](install-set.json).
+
+| Plugin | What Rust handles |
+| --- | --- |
+| Guard | Batch text replacement in large files |
+| Memory Native | Rebuilding the local lexical index |
+| Usage Statistics | Aggregating usage across sessions |
+| Work Dashboard | Summarizing token usage for each session |
+| MSE Learning | Reading pages of learning entries for recall |
+
 ## Media@Missher
 
 [Media-Missher-Ego](https://github.com/Missher12/Media-Missher-Ego) is the current media entry and remains private. It uses ego lite for Bilibili, Xiaohongshu, Douyin, Weibo and X, with incremental consolidation, resumable runs, historical comparisons and local exports. Its delivery notes own DSH integration and installation instructions.

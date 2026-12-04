@@ -63,6 +63,18 @@
 | [MSE · 持久学习](https://github.com/Missher12/Missher-MSE-Learning) | 长期纠错、失败经验与学习整理 | 公开 | [1.5.3](https://github.com/Missher12/Missher-MSE-Learning/releases/tag/v1.5.3) |
 | [Guard](https://github.com/Missher12/Guard) | Windows/macOS shell 检查、可靠文件批处理与办公文档操作 | 公开；Windows 和 macOS | [0.6.2](https://github.com/Missher12/Guard/releases/tag/v0.6.2) |
 
+## Rust 核心（本地试用）
+
+这五个插件的本地试用版已在 DSH 中用 Rust 处理下列操作。公开安装包见各插件的 Releases 和[批量安装清单](install-set.json)。
+
+| 插件 | Rust 负责的部分 |
+| --- | --- |
+| Guard | 大文件的批量文本替换 |
+| Memory Native | 重建本地词法索引 |
+| 使用统计 | 跨会话用量聚合 |
+| 工作仪表盘 | 汇总各会话的 Token 用量 |
+| MSE Learning | 分页读取用于召回的学习条目 |
+
 ## Media@Missher
 
 [Media-Missher-Ego](https://github.com/Missher12/Media-Missher-Ego) 是当前媒体采集入口，仓库保持私有。它基于 ego lite 处理 Bilibili、小红书、抖音、微博和 X，支持增量汇总、断点续采、历史对比和本地导出。DSH 接入与安装方式以该项目的交付说明为准。
