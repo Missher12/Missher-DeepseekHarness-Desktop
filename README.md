@@ -24,11 +24,11 @@ Choose **Intel Mac** for a Mac with an Intel processor, and **Ubuntu x64** for a
 
 | Computer / 电脑 | Download / 下载 | Requirements |
 | --- | --- | --- |
-| **Intel Mac** | [0.2.2-rc.4 ZIP](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/download/desktop-v0.2.2-rc.4.intel.1/deepseek-harness-0.2.2-rc.4-mac-x64-official-ui-unsigned.zip) · [Release notes / 版本说明](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.2-rc.4.intel.1) | macOS 13+ x64; original upstream UI, community build |
+| **Intel Mac** | [0.3.0-rc.3 GitHub alerts ZIP](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/download/desktop-v0.3.0-rc.3.intel.1/deepseek-harness-0.3.0-rc.3-mac-x64-github-updates-unsigned.zip) · [Prerelease and plain build](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.3.0-rc.3.intel.1) | macOS 13+ x64, community build |
 | **Ubuntu x64** | [DEB 安装包（推荐）](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/download/desktop-v0.2.1-alpha.2.20261014.1/deepseek-harness-0.2.1-alpha.2.20261014.1-linux-x64-unsigned.deb) · [Release notes / 版本说明](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.1-alpha.2.20261014.1) | Ubuntu 24.04 x64 |
 | **Ubuntu x64, portable** | [AppImage](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/download/desktop-v0.2.1-alpha.2.20261014.1/deepseek-harness-0.2.1-alpha.2.20261014.1-linux-x64-unsigned.AppImage) | Built; separate AppImage launch not qualified |
 
-The Intel download is the **0.2.2-rc.4 community build with the original upstream UI**, with [build and update instructions](distribution/macos/official-ui/README.md). The Ubuntu downloads and [seven-plugin set](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.1-alpha.2.20261014.1) remain historical releases; use the independent projects in the [plugin directory](plugins/README.md) for plugin updates.
+Both Intel packages use the upstream interface. In the alerts build, open **DeepSeek Harness → Check for Updates…** to check this repository. Download and install manually. See [build and update instructions](distribution/macos/intel-rc3/README.md) for both editions. The Ubuntu downloads and [seven-plugin set](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.1-alpha.2.20261014.1) remain historical releases; use the independent projects in the [plugin directory](plugins/README.md) for plugin updates.
 
 For that historical release, the Ubuntu DEB has passed installation and desktop startup checks. The Intel Mac DMG has passed native packaging, integrity, isolated workspace and actual renderer checks. [Verification details](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.1-alpha.2.20261014.1) describe the exact scope; these checks do not qualify every model or plugin workflow. Desktop and plugin packages must each be installed on the target computer.
 
@@ -40,7 +40,7 @@ Each release includes SHA-256 checksums and its validation scope. [All releases]
 2. When replacing an existing copy, quit it first. Keep a backup of its data and existing application until the new version works.
 3. Open the app from Applications. If macOS blocks this unsigned community app, verify the release source and checksum, then use the system’s per-app approval in **System Settings → Privacy & Security**. Do not disable Gatekeeper globally.
 
-The 0.2.2-rc.4 package uses the upstream `~/.dsh` and `~/Library/Application Support/@deepseek-ai/dsh-desktop` locations; replacing the app does not replace plugin settings, chats or credentials. Historical community data directories are not migrated automatically; see the [version guide](distribution/macos/official-ui/README.md).
+Both builds use the upstream `~/.dsh` and `~/Library/Application Support/@deepseek-ai/dsh-desktop` directories. Back up your data and check plugin compatibility before upgrading. See the [previous guide](distribution/macos/official-ui/README.md) for older community data locations.
 
 ### Install on Ubuntu
 

@@ -24,11 +24,11 @@ Intel 芯片的 Mac 选择 **Intel Mac**；使用 Intel/AMD 64 位处理器的 U
 
 | 电脑 | 下载 | 适用范围 |
 | --- | --- | --- |
-| **Intel Mac** | [0.2.2-rc.4 ZIP](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/download/desktop-v0.2.2-rc.4.intel.1/deepseek-harness-0.2.2-rc.4-mac-x64-official-ui-unsigned.zip) · [版本说明](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.2-rc.4.intel.1) | macOS 13+ Intel；官方原版界面、社区构建 |
+| **Intel Mac** | [0.3.0-rc.3 更新提醒版 ZIP](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/download/desktop-v0.3.0-rc.3.intel.1/deepseek-harness-0.3.0-rc.3-mac-x64-github-updates-unsigned.zip) · [预发布说明及原版界面包](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.3.0-rc.3.intel.1) | macOS 13+ Intel，社区构建 |
 | **Ubuntu x64** | [DEB 安装包（推荐）](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/download/desktop-v0.2.1-alpha.2.20261014.1/deepseek-harness-0.2.1-alpha.2.20261014.1-linux-x64-unsigned.deb) · [版本说明](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.1-alpha.2.20261014.1) | Ubuntu 24.04 x64 |
 | **Ubuntu x64 便携格式** | [AppImage](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/download/desktop-v0.2.1-alpha.2.20261014.1/deepseek-harness-0.2.1-alpha.2.20261014.1-linux-x64-unsigned.AppImage) | 已构建；未单独完成 AppImage 启动验收 |
 
-Intel 下载为 **0.2.2-rc.4 官方原版界面社区包**，提供[构建与更新方法](distribution/macos/official-ui/README.zh.md)。Ubuntu 下载和[七插件合集](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.1-alpha.2.20261014.1)继续保留历史版本；插件更新使用[插件目录](plugins/README.zh.md)中的独立项目入口。
+两个 Intel 包都沿用上游界面。提醒版可在 **DeepSeek Harness → 检查更新…** 查看本仓库的新版，下载和安装由你决定。另有不含 GitHub 提醒的版本。详见[构建与更新方法](distribution/macos/intel-rc3/README.zh.md)。Ubuntu 下载和[七插件合集](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.1-alpha.2.20261014.1)继续保留历史版本；插件更新使用[插件目录](plugins/README.zh.md)中的独立项目入口。
 
 上述历史版本的 Ubuntu DEB 已通过安装及桌面启动检查；Intel Mac DMG 已通过原生打包、完整性、隔离工作区和实际界面检查。[验证说明](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.1-alpha.2.20261014.1)列出准确范围，这些检查不代表每种模型或插件流程都已验收。桌面安装包和插件包需要分别安装到目标电脑。
 
@@ -40,7 +40,7 @@ Intel 下载为 **0.2.2-rc.4 官方原版界面社区包**，提供[构建与更
 2. 替换已有应用前先正常退出，保留数据和旧应用备份，确认新版正常后再处理备份。
 3. 从应用程序中打开。如果 macOS 拦截此社区未公证包，先核对来源与校验值，再在 **系统设置 → 隐私与安全性** 中对该应用单独允许打开；无需关闭系统整体安全检查。
 
-0.2.2-rc.4 包使用官方 `~/.dsh` 和 `~/Library/Application Support/@deepseek-ai/dsh-desktop` 路径；替换应用本体不替换插件配置、会话或凭据。历史社区版的独立数据目录不会自动迁移，见[版本说明](distribution/macos/official-ui/README.zh.md)。
+这两个包使用上游的 `~/.dsh` 和 `~/Library/Application Support/@deepseek-ai/dsh-desktop` 目录。请在升级前备份数据并确认插件兼容。旧社区版独立目录的处理见[历史版本说明](distribution/macos/official-ui/README.zh.md)。
 
 ### Ubuntu 安装
 
