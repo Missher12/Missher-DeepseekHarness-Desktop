@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write distribution/macos/intel-rc4/README.md
+/intel-mac-0-3-0-rc-4:
+  en: 7bebf760e89c0317
+  zh: e6a9de5851a8a771
+/intel-mac-0-3-0-rc-4/upgrade-from-the-alerts-edition:
+  en: 186153a7cacb0d2e
+  zh: 9a84db44886bdab7
+/intel-mac-0-3-0-rc-4/update-in-the-app:
+  en: c1713248a3c9a452
+  zh: ab0ecafa5d3533cd
+/intel-mac-0-3-0-rc-4/build-and-verify-locally:
+  en: c27243f4d932bf34
+  zh: 4973e9c351f6a2f7

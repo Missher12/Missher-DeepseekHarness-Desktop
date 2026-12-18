@@ -24,11 +24,11 @@ Choose **Intel Mac** for a Mac with an Intel processor, and **Ubuntu x64** for a
 
 | Computer / 电脑 | Download / 下载 | Requirements |
 | --- | --- | --- |
-| **Intel Mac** | [0.3.0-rc.3 GitHub alerts ZIP](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/download/desktop-v0.3.0-rc.3.intel.1/deepseek-harness-0.3.0-rc.3-mac-x64-github-updates-unsigned.zip) · [Prerelease and plain build](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.3.0-rc.3.intel.1) | macOS 13+ x64, community build |
+| **Intel Mac** | [0.3.0-rc.4 in-app updates ZIP](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/download/desktop-v0.3.0-rc.4.intel.1/deepseek-harness-0.3.0-rc.4-mac-x64-github-updates-unsigned.zip) · [Prerelease and checksums](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.3.0-rc.4.intel.1) | macOS 13+ x64, community build |
 | **Ubuntu x64** | [DEB 安装包（推荐）](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/download/desktop-v0.2.1-alpha.2.20261014.1/deepseek-harness-0.2.1-alpha.2.20261014.1-linux-x64-unsigned.deb) · [Release notes / 版本说明](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.1-alpha.2.20261014.1) | Ubuntu 24.04 x64 |
 | **Ubuntu x64, portable** | [AppImage](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/download/desktop-v0.2.1-alpha.2.20261014.1/deepseek-harness-0.2.1-alpha.2.20261014.1-linux-x64-unsigned.AppImage) | Built; separate AppImage launch not qualified |
 
-Both Intel packages use the upstream interface. In the alerts build, open **DeepSeek Harness → Check for Updates…** to check this repository. Download and install manually. See [build and update instructions](distribution/macos/intel-rc3/README.md) for both editions. The Ubuntu downloads and [seven-plugin set](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.1-alpha.2.20261014.1) remain historical releases; use the independent projects in the [plugin directory](plugins/README.md) for plugin updates.
+The Intel package retains the upstream interface. Install this ZIP manually if you use rc.3 alerts. For future signed releases in this repository, choose **DeepSeek Harness → Check for Updates… → Update and restart**. The app downloads and verifies the package, then waits for idle before restarting. See [build and update instructions](distribution/macos/intel-rc4/README.md). The Ubuntu downloads and [seven-plugin set](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.1-alpha.2.20261014.1) remain historical releases; use the independent projects in the [plugin directory](plugins/README.md) for plugin updates.
 
 For that historical release, the Ubuntu DEB has passed installation and desktop startup checks. The Intel Mac DMG has passed native packaging, integrity, isolated workspace and actual renderer checks. [Verification details](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.1-alpha.2.20261014.1) describe the exact scope; these checks do not qualify every model or plugin workflow. Desktop and plugin packages must each be installed on the target computer.
 
@@ -36,11 +36,11 @@ Each release includes SHA-256 checksums and its validation scope. [All releases]
 
 ### Install on Intel Mac
 
-1. Download and extract the ZIP above. Drag **DeepSeek Harness.app** into **Applications**.
-2. When replacing an existing copy, quit it first. Keep a backup of its data and existing application until the new version works.
+1. Back up your data and update any installed copies of [Focus, Guard, Context Manager and Project Ops](plugins/README.md#install-recommended-plugins). This build requires macOS 13 or newer on Intel.
+2. Verify and extract the ZIP. Wait for tasks and scheduled reminders to finish, quit DSH normally and retain a backup of the old app. Drag **DeepSeek Harness.app** into **Applications**.
 3. Open the app from Applications. If macOS blocks this unsigned community app, verify the release source and checksum, then use the system’s per-app approval in **System Settings → Privacy & Security**. Do not disable Gatekeeper globally.
 
-Both builds use the upstream `~/.dsh` and `~/Library/Application Support/@deepseek-ai/dsh-desktop` directories. Back up your data and check plugin compatibility before upgrading. See the [previous guide](distribution/macos/official-ui/README.md) for older community data locations.
+This build uses the upstream `~/.dsh` and `~/Library/Application Support/@deepseek-ai/dsh-desktop` directories. Back up your data and check plugin compatibility before upgrading. See the [previous guide](distribution/macos/official-ui/README.md) for older community data locations.
 
 ### Install on Ubuntu
 
@@ -71,7 +71,7 @@ The [plugin directory](plugins/README.md) groups everyday plugins and platform-s
 
 Plugins release and install separately. Private projects require repository access; personal settings, sessions, memory and learning data remain in their respective runtime environments.
 
-The [source catalog](plugins/catalog.json) contains 13 plugins. To install the 12 public packages in one agent conversation, use the [install manifest](plugins/install-set.json) and [installation prompt](plugins/README.md#install-recommended-plugins). These packages were checked against official DSH 0.2.2-rc.5 on Intel macOS.
+The [source catalog](plugins/catalog.json) includes historical projects. We verified loading the 11 recommended public plugins on isolated rc.3 and rc.4 Intel Mac desktop hosts. See the [install manifest](plugins/install-set.json) and [installation prompt](plugins/README.md#install-recommended-plugins).
 
 ## Common questions
 

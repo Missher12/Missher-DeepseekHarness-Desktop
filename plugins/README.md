@@ -6,16 +6,16 @@ English | [中文](README.zh.md)
 
 ![DSH recommended plugins · brand illustration](../docs/images/plugins-cover.png)
 
-There are **13 independent plugins: 12 public and 1 private**. The recommended set includes all 12 public plugins; private Media@Missher Ego is installed separately. Use Memory Native for the current memory system.
+For rc.4 we recommend **11 public plugins**. The source catalog retains historical projects. The install set excludes Superagent and private projects.
 
 <a id="install-recommended-plugins"></a>
 
 ## Install the recommended set in one agent chat
 
-Give an agent the main repository URL and the prompt below. The [public install manifest](install-set.json) lists published Release `.tgz` packages for all 12 public plugins. Existing plugin instances, settings and data are preserved.
+Give an agent the main repository URL and the prompt below. The [public install manifest](install-set.json) lists published Release `.tgz` packages for the 11 recommended public plugins. Existing plugin instances, settings and data are preserved.
 
 > Read `https://github.com/Missher12/Missher-DeepseekHarness-Desktop/blob/main/plugins/install-set.json`.
-> Install or update all 12 public plugins in my current DSH installation in this chat.
+> Install or update the 11 recommended public plugins in my current DSH installation in this chat.
 > Check each repository for newer stable Releases with a matching `.tgz`; prefer a newer Host-compatible release,
 > otherwise use the verified package listed. Check package identities and versions; keep Memory on its current native release line.
 > Prefer the Host's native plugin manager and update existing instances while preserving settings, sessions, memory and learning data.
@@ -23,10 +23,12 @@ Give an agent the main repository URL and the prompt below. The [public install 
 > Load updates as the Host requires without force-quitting an active application.
 > Report each installed version, enabled and loaded state, and any failure, missing capability or pending restart.
 
-The table below describes each plugin. The install packages were checked against the official DSH 0.2.2-rc.5 on Intel macOS. Guard supports Windows and macOS; its runtime is skipped on Linux hosts.
+The following plugins loaded on isolated rc.3 and rc.4 desktop hosts on Intel macOS. Update installed copies of Focus, Guard, Context Manager and Project Ops before upgrading the desktop app. Guard supports Windows and macOS.
 
 <!-- plugin-visual-guide -->
 ## Choose plugins visually
+
+The diagram includes historical projects. Use the list below for current releases.
 
 ![12 public plugins grouped by purpose](../docs/images/plugin-map.en.svg)
 
@@ -35,33 +37,32 @@ These groups describe capabilities, not runtime dependencies. Private Media@Miss
 | Goal | Start here | Inspect next |
 | --- | --- | --- |
 | Continue a long task and retain context across chats | Context Manager for the current conversation; Memory Native for lasting facts and sources | Read the summary or source text and verify scope and current facts |
-| Dispatch a bounded task to a separate session | Superagent selects the real workspace; Focus supplies task methods as needed | Inspect activity and results, then locate deliverables with Project Ops |
+| Organize tasks and deliverables | Focus guides execution and Project Ops tracks files | Open the delivered files to verify results |
 | Process files and verify execution | Guard checks the executor, directory and explicit input list | Read per-item results, including failures and unresolved items |
 | Improve reading and understand usage | Output Renderer adjusts layout; Reasoning Effort selects declared model levels | Usage Statistics shows activity; Dashboard links to sessions needing attention |
 
-For example, ask Superagent to analyze a project's entry points with source references and no file changes. Review the real session and use Project Ops to open the resulting files. A workbench state or chart color alone does not establish task completion.
+For example, ask for a read-only project review with source references, then check the findings against the original files.
 
 Each plugin repository includes an illustrated usage guide with steps, examples, result checks and settings advice. Flow diagrams and scene illustrations are labeled; existing screenshots retain their version context.
 <!-- /plugin-visual-guide -->
 
 <a id="public-plugins"></a>
 
-## Recommended plugins (12 public)
+## Recommended plugins (11 public)
 
 | Plugin | Purpose | Access | Release |
 | --- | --- | --- | --- |
-| [Memory Native](https://github.com/Missher12/Missher-DSH-Memory-Native) | Cross-session memory, search and source-linked recall | Public | [1.12.0](https://github.com/Missher12/Missher-DSH-Memory-Native/releases/tag/v1.12.0) |
-| [Context Manager](https://github.com/Missher12/Missher-DSH-Context-Manager) | Context, usage, pre-request and idle compaction | Public | [1.0.13](https://github.com/Missher12/Missher-DSH-Context-Manager/releases/tag/v1.0.13) |
-| [Usage Statistics](https://github.com/Missher12/Missher-DSH-Usage-Statistics) | Cross-session usage, activity and rankings | Public | [1.0.2](https://github.com/Missher12/Missher-DSH-Usage-Statistics/releases/tag/v1.0.2) |
-| [Output Renderer](https://github.com/Missher12/Missher-DSH-Output-Renderer) | Reading layouts, reasoning and tool details, typography and streaming effects | Public | [1.0.7](https://github.com/Missher12/Missher-DSH-Output-Renderer/releases/tag/v1.0.7) |
-| [Session Bridge](https://github.com/Missher12/Missher-DSH-Session-Bridge) | Session IDs, cross-session messages, scratch workspaces and archived-session management | Public | [1.0.12](https://github.com/Missher12/Missher-DSH-Session-Bridge/releases/tag/v1.0.12) |
-| [Reasoning Effort](https://github.com/Missher12/Missher-DSH-Reasoning-Effort) | Supported reasoning levels and inline model controls | Public | [1.0.12](https://github.com/Missher12/Missher-DSH-Reasoning-Effort/releases/tag/v1.0.12) |
-| [Project Ops](https://github.com/Missher12/Missher-DSH-Project-Ops) | Project tasks and files, artifact previews and file locations | Public | [1.0.7](https://github.com/Missher12/Missher-DSH-Project-Ops/releases/tag/v1.0.7) |
-| [Superagent](https://github.com/Missher12/Missher-DSH-Superagent) | Dispatch project tasks, inspect progress and follow up | Public | [1.15.36](https://github.com/Missher12/Missher-DSH-Superagent/releases/tag/v1.15.36) |
-| [Focus](https://github.com/Missher12/Missher-DSH-Focus) | Research, writing, data, files and app tasks, with dedicated development workflows | Public | [0.6.2](https://github.com/Missher12/Missher-DSH-Focus/releases/tag/v0.6.2) |
-| [Dashboard](https://github.com/Missher12/Missher-DSH-Dashboard) | Session status, Token trends, goals and Superagent overview | Public | [0.4.5](https://github.com/Missher12/Missher-DSH-Dashboard/releases/tag/v0.4.5) |
-| [MSE Learning](https://github.com/Missher12/Missher-MSE-Learning) | Standing corrections, failure lessons and learning consolidation | Public | [1.5.3](https://github.com/Missher12/Missher-MSE-Learning/releases/tag/v1.5.3) |
-| [Guard](https://github.com/Missher12/Guard) | Windows/macOS shell checks, reliable file batches and Office document operations | Public; Windows and macOS | [0.6.2](https://github.com/Missher12/Guard/releases/tag/v0.6.2) |
+| [Memory Native](https://github.com/Missher12/Missher-DSH-Memory-Native) | Cross-session memory, search and source-linked recall | Public | [2.0.3](https://github.com/Missher12/Missher-DSH-Memory-Native/releases/tag/v2.0.3) |
+| [Context Manager](https://github.com/Missher12/Missher-DSH-Context-Manager) | Context, usage, pre-request and idle compaction | Public | [1.0.17](https://github.com/Missher12/Missher-DSH-Context-Manager/releases/tag/v1.0.17) |
+| [Usage Statistics](https://github.com/Missher12/Missher-DSH-Usage-Statistics) | Cross-session usage, activity and rankings | Public | [1.0.5](https://github.com/Missher12/Missher-DSH-Usage-Statistics/releases/tag/v1.0.5) |
+| [Output Renderer](https://github.com/Missher12/Missher-DSH-Output-Renderer) | Reading layouts, reasoning and tool details, typography and streaming effects | Public | [1.3.2](https://github.com/Missher12/Missher-DSH-Output-Renderer/releases/tag/v1.3.2) |
+| [Session Bridge](https://github.com/Missher12/Missher-DSH-Session-Bridge) | Session IDs, cross-session messages, scratch workspaces and archived-session management | Public | [1.2.2](https://github.com/Missher12/Missher-DSH-Session-Bridge/releases/tag/v1.2.2) |
+| [Reasoning Effort](https://github.com/Missher12/Missher-DSH-Reasoning-Effort) | Supported reasoning levels and inline model controls | Public | [1.0.17](https://github.com/Missher12/Missher-DSH-Reasoning-Effort/releases/tag/v1.0.17) |
+| [Project Ops](https://github.com/Missher12/Missher-DSH-Project-Ops) | Project tasks and files, artifact previews and file locations | Public | [1.1.4](https://github.com/Missher12/Missher-DSH-Project-Ops/releases/tag/v1.1.4) |
+| [Focus](https://github.com/Missher12/Missher-DSH-Focus) | Research, writing, data, files and app tasks, with dedicated development workflows | Public | [0.8.1](https://github.com/Missher12/Missher-DSH-Focus/releases/tag/v0.8.1) |
+| [Dashboard](https://github.com/Missher12/Missher-DSH-Dashboard) | Session status, Token trends, goals and Superagent overview | Public | [0.4.9](https://github.com/Missher12/Missher-DSH-Dashboard/releases/tag/v0.4.9) |
+| [MSE Learning](https://github.com/Missher12/Missher-MSE-Learning) | Standing corrections, failure lessons and learning consolidation | Public | [2.0.3](https://github.com/Missher12/Missher-MSE-Learning/releases/tag/v2.0.3) |
+| [Guard](https://github.com/Missher12/Guard) | Windows/macOS shell checks, reliable file batches and Office document operations | Public; Windows and macOS | [0.6.10](https://github.com/Missher12/Guard/releases/tag/v0.6.10) |
 
 ## Rust cores in local trials
 

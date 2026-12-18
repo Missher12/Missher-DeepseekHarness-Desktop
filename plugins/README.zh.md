@@ -6,7 +6,7 @@
 
 ![DSH 推荐插件 · 品牌插画](../docs/images/plugins-cover.png)
 
-这里有 **13 个独立插件：12 个公开、1 个私有**。推荐安装包含全部 12 个公开插件；私有的 Media@Missher Ego 单独安装。记忆系统使用当前 Memory Native。
+rc.4 推荐安装 **11 个公开插件**。源码目录保留历史项目。Superagent 不在本次兼容范围内，私有项目也不随推荐清单安装。
 
 <a id="install-recommended-plugins"></a>
 
@@ -15,7 +15,7 @@
 把主仓链接和下面这段话交给 Agent，即可在同一个会话中依次安装。使用[公开安装清单](install-set.json)中的 Release `.tgz` 包，保留现有插件实例、配置和数据。
 
 > 请读取 `https://github.com/Missher12/Missher-DeepseekHarness-Desktop/blob/main/plugins/install-set.json`，
-> 在我当前使用的 DSH 中，一次完成清单内全部 12 个公开插件的安装或更新。
+> 在我当前使用的 DSH 中，一次完成清单内推荐的 11 个公开插件的安装或更新。
 > 先查询各仓库最新的正式 Release；有兼容新版且包含正确包名的 `.tgz` 时优先使用新版，
 > 否则使用清单中已核对的安装包。核对包名、版本和宿主兼容性；Memory 沿用当前原生发行系列。
 > 优先使用宿主原生插件管理接口，在原插件实例上更新，保留配置、会话、记忆和学习数据。
@@ -23,10 +23,12 @@
 > 按宿主要求加载更新，不强退正在工作的应用。完成后逐项列出安装版本、启用及加载状态；
 > 缺少能力、安装失败和需要重启的项目单独说明。
 
-可在下表先了解各插件用途。安装包已对照 Intel macOS 上的官方 DSH 0.2.2-rc.5 核验。Guard 支持 Windows 与 macOS；Linux 宿主会跳过它的运行功能。
+已在 Intel Mac 的 rc.3 和 rc.4 隔离桌面宿主验证下列插件加载。请先更新已安装的 Focus、Guard、Context Manager 和 Project Ops，再升级桌面端。Guard 支持 Windows 和 macOS。
 
 <!-- plugin-visual-guide -->
 ## 看图选择插件
+
+下图展示历史插件分工，当前推荐版本以下方列表为准。
 
 ![12 个公开插件：记忆、会话、执行与观察的分工](../docs/images/plugin-map.svg)
 
@@ -35,33 +37,32 @@
 | 想完成的事 | 从哪里开始 | 接着看什么 |
 | --- | --- | --- |
 | 长会话继续开发，同时保留跨会话背景 | Context Manager 整理本轮历史，Memory Native 管理长期事实与来源 | 展开摘要或记忆原句，确认目标、范围与当前事实 |
-| 把明确任务交给独立会话 | Superagent 选真实工作区并派单，Focus 提供按需工作方法 | 看成员活动和结果，再用 Project Ops 定位实际交付文件 |
+| 整理项目任务和交付 | Focus 提供执行检查，Project Ops 记录项目文件 | 打开实际文件核对结果 |
 | 处理文件并核对执行情况 | Guard 先检查执行器、目录和输入清单 | 核对逐项回执，保留失败与未解决项 |
 | 改善阅读并了解使用情况 | Output Renderer 调布局，Reasoning Effort 选模型支持档位 | Usage Statistics 看长期活动，Dashboard 定位需关注会话 |
 
-例如：“交给 Superagent 只读分析当前项目，列出入口和依据，不改文件。”任务完成后，回到真实会话核对结论，用 Project Ops 打开实际产物。插件各司其职，工作台状态和图表颜色不能单独代替任务验收。
+可以让 Agent 只读分析项目并列出依据，再回到原始文件核对结论。
 
 下方每个插件的仓库首页都有“图解使用流程”，包含操作步骤、具体示例、结果检查点与设置建议。流程图和场景插画明确标为示意；已有界面截图保留版本说明。
 <!-- /plugin-visual-guide -->
 
 <a id="public-plugins"></a>
 
-## 推荐插件（12 个公开）
+## 推荐插件（11 个公开）
 
 | 插件 | 用途 | 访问 | 发布版本 |
 | --- | --- | --- | --- |
-| [Memory Native · 记忆系统](https://github.com/Missher12/Missher-DSH-Memory-Native) | 跨会话记忆、检索和来源追溯 | 公开 | [1.12.0](https://github.com/Missher12/Missher-DSH-Memory-Native/releases/tag/v1.12.0) |
-| [上下文管理](https://github.com/Missher12/Missher-DSH-Context-Manager) | 上下文、用量与请求前、空闲压缩 | 公开 | [1.0.13](https://github.com/Missher12/Missher-DSH-Context-Manager/releases/tag/v1.0.13) |
-| [使用统计](https://github.com/Missher12/Missher-DSH-Usage-Statistics) | 跨会话用量、活动和排行 | 公开 | [1.0.2](https://github.com/Missher12/Missher-DSH-Usage-Statistics/releases/tag/v1.0.2) |
-| [输出外观](https://github.com/Missher12/Missher-DSH-Output-Renderer) | 回答布局、思考与工具详情、字号和流式效果 | 公开 | [1.0.7](https://github.com/Missher12/Missher-DSH-Output-Renderer/releases/tag/v1.0.7) |
-| [会话桥接](https://github.com/Missher12/Missher-DSH-Session-Bridge) | 会话 ID、跨会话投递、临时工作区与归档会话管理 | 公开 | [1.0.12](https://github.com/Missher12/Missher-DSH-Session-Bridge/releases/tag/v1.0.12) |
-| [思考强度](https://github.com/Missher12/Missher-DSH-Reasoning-Effort) | 模型支持的思考档位与行内控制 | 公开 | [1.0.12](https://github.com/Missher12/Missher-DSH-Reasoning-Effort/releases/tag/v1.0.12) |
-| [Project Ops · 项目工作区](https://github.com/Missher12/Missher-DSH-Project-Ops) | 项目任务与文件、产物预览和定位 | 公开 | [1.0.7](https://github.com/Missher12/Missher-DSH-Project-Ops/releases/tag/v1.0.7) |
-| [Superagent · 项目任务](https://github.com/Missher12/Missher-DSH-Superagent) | 派出项目任务，查看进度并继续跟进 | 公开 | [1.15.36](https://github.com/Missher12/Missher-DSH-Superagent/releases/tag/v1.15.36) |
-| [Focus · 执行增强](https://github.com/Missher12/Missher-DSH-Focus) | 研究、写作、数据、文件和应用任务，保留开发专用流程 | 公开 | [0.6.2](https://github.com/Missher12/Missher-DSH-Focus/releases/tag/v0.6.2) |
-| [工作仪表盘](https://github.com/Missher12/Missher-DSH-Dashboard) | 会话状态、Token 趋势、目标进度与 Superagent 概览 | 公开 | [0.4.5](https://github.com/Missher12/Missher-DSH-Dashboard/releases/tag/v0.4.5) |
-| [MSE · 持久学习](https://github.com/Missher12/Missher-MSE-Learning) | 长期纠错、失败经验与学习整理 | 公开 | [1.5.3](https://github.com/Missher12/Missher-MSE-Learning/releases/tag/v1.5.3) |
-| [Guard](https://github.com/Missher12/Guard) | Windows/macOS shell 检查、可靠文件批处理与办公文档操作 | 公开；Windows 和 macOS | [0.6.2](https://github.com/Missher12/Guard/releases/tag/v0.6.2) |
+| [Memory Native · 记忆系统](https://github.com/Missher12/Missher-DSH-Memory-Native) | 跨会话记忆、检索和来源追溯 | 公开 | [2.0.3](https://github.com/Missher12/Missher-DSH-Memory-Native/releases/tag/v2.0.3) |
+| [上下文管理](https://github.com/Missher12/Missher-DSH-Context-Manager) | 上下文、用量与请求前、空闲压缩 | 公开 | [1.0.17](https://github.com/Missher12/Missher-DSH-Context-Manager/releases/tag/v1.0.17) |
+| [使用统计](https://github.com/Missher12/Missher-DSH-Usage-Statistics) | 跨会话用量、活动和排行 | 公开 | [1.0.5](https://github.com/Missher12/Missher-DSH-Usage-Statistics/releases/tag/v1.0.5) |
+| [输出外观](https://github.com/Missher12/Missher-DSH-Output-Renderer) | 回答布局、思考与工具详情、字号和流式效果 | 公开 | [1.3.2](https://github.com/Missher12/Missher-DSH-Output-Renderer/releases/tag/v1.3.2) |
+| [会话桥接](https://github.com/Missher12/Missher-DSH-Session-Bridge) | 会话 ID、跨会话投递、临时工作区与归档会话管理 | 公开 | [1.2.2](https://github.com/Missher12/Missher-DSH-Session-Bridge/releases/tag/v1.2.2) |
+| [思考强度](https://github.com/Missher12/Missher-DSH-Reasoning-Effort) | 模型支持的思考档位与行内控制 | 公开 | [1.0.17](https://github.com/Missher12/Missher-DSH-Reasoning-Effort/releases/tag/v1.0.17) |
+| [Project Ops · 项目工作区](https://github.com/Missher12/Missher-DSH-Project-Ops) | 项目任务与文件、产物预览和定位 | 公开 | [1.1.4](https://github.com/Missher12/Missher-DSH-Project-Ops/releases/tag/v1.1.4) |
+| [Focus · 执行增强](https://github.com/Missher12/Missher-DSH-Focus) | 研究、写作、数据、文件和应用任务，保留开发专用流程 | 公开 | [0.8.1](https://github.com/Missher12/Missher-DSH-Focus/releases/tag/v0.8.1) |
+| [工作仪表盘](https://github.com/Missher12/Missher-DSH-Dashboard) | 会话状态、Token 趋势、目标进度与 Superagent 概览 | 公开 | [0.4.9](https://github.com/Missher12/Missher-DSH-Dashboard/releases/tag/v0.4.9) |
+| [MSE · 持久学习](https://github.com/Missher12/Missher-MSE-Learning) | 长期纠错、失败经验与学习整理 | 公开 | [2.0.3](https://github.com/Missher12/Missher-MSE-Learning/releases/tag/v2.0.3) |
+| [Guard](https://github.com/Missher12/Guard) | Windows/macOS shell 检查、可靠文件批处理与办公文档操作 | 公开；Windows 和 macOS | [0.6.10](https://github.com/Missher12/Guard/releases/tag/v0.6.10) |
 
 ## Rust 核心（本地试用）
 
