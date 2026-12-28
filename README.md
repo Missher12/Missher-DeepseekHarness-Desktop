@@ -24,19 +24,19 @@ Choose **Intel Mac** for a Mac with an Intel processor, and **Ubuntu x64** for a
 
 | Computer / 电脑 | Download / 下载 | Requirements |
 | --- | --- | --- |
-| **Intel Mac** | [0.3.0-rc.4 in-app updates ZIP](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/download/desktop-v0.3.0-rc.4.intel.1/deepseek-harness-0.3.0-rc.4-mac-x64-github-updates-unsigned.zip) · [Prerelease and checksums](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.3.0-rc.4.intel.1) | macOS 13+ x64, community build |
+| **Intel Mac** | [0.4.0-rc.1 in-app updates ZIP](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/download/desktop-v0.4.0-rc.1.intel.1/deepseek-harness-0.4.0-rc.1-mac-x64-github-updates-unsigned.zip) · [Prerelease and checksums](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.4.0-rc.1.intel.1) | macOS 13+ x64, community build |
 | **Ubuntu x64** | [DEB 安装包（推荐）](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/download/desktop-v0.2.1-alpha.2.20261014.1/deepseek-harness-0.2.1-alpha.2.20261014.1-linux-x64-unsigned.deb) · [Release notes / 版本说明](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.1-alpha.2.20261014.1) | Ubuntu 24.04 x64 |
 | **Ubuntu x64, portable** | [AppImage](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/download/desktop-v0.2.1-alpha.2.20261014.1/deepseek-harness-0.2.1-alpha.2.20261014.1-linux-x64-unsigned.AppImage) | Built; separate AppImage launch not qualified |
 
-The Intel package retains the upstream interface. Install this ZIP manually if you use rc.3 alerts. For future signed releases in this repository, choose **DeepSeek Harness → Check for Updates… → Update and restart**. The app downloads and verifies the package, then waits for idle before restarting. See [build and update instructions](distribution/macos/intel-rc4/README.md). The Ubuntu downloads and [seven-plugin set](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.1-alpha.2.20261014.1) remain historical releases; use the independent projects in the [plugin directory](plugins/README.md) for plugin updates.
+The Intel build uses the upstream interface. From the 0.3.0-rc.4 in-app edition, choose **DeepSeek Harness → Check for Updates… → Update and restart**. Check plugin compatibility first. The app verifies the signed manifest and ZIP, then waits for idle before restarting. See [build and update instructions](distribution/macos/intel-040rc1/README.md). The Ubuntu downloads and [seven-plugin set](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.1-alpha.2.20261014.1) remain historical releases; use the independent projects in the [plugin directory](plugins/README.md) for plugin updates.
 
 For that historical release, the Ubuntu DEB has passed installation and desktop startup checks. The Intel Mac DMG has passed native packaging, integrity, isolated workspace and actual renderer checks. [Verification details](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.1-alpha.2.20261014.1) describe the exact scope; these checks do not qualify every model or plugin workflow. Desktop and plugin packages must each be installed on the target computer.
 
-Each release includes SHA-256 checksums and its validation scope. [All releases](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases) retain earlier packages. A source ZIP under **Code** is a source snapshot, not an installer. Linux x64 uses the published update feed; downloads and installation require separate user actions, with downgrades disabled. The installed DEB and a same-version update check were verified; cross-version automatic installation was not exercised. The current Intel Mac community package uses manual ZIP installation.
+Each release includes SHA-256 checksums and its validation scope. [All releases](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases) retain earlier packages. A source ZIP under **Code** is a source snapshot, not an installer. Linux x64 uses the published update feed; downloads and installation require separate user actions, with downgrades disabled. The installed DEB and a same-version update check were verified; cross-version automatic installation was not exercised.
 
 ### Install on Intel Mac
 
-1. Back up your data and update any installed copies of [Focus, Guard, Context Manager and Project Ops](plugins/README.md#install-recommended-plugins). This build requires macOS 13 or newer on Intel.
+1. Back up your data and check that your plugins support 0.4.0-rc.1. Use manual installation for a first install or an older alerts-only build. Requires an Intel Mac with macOS 13 or later.
 2. Verify and extract the ZIP. Wait for tasks and scheduled reminders to finish, quit DSH normally and retain a backup of the old app. Drag **DeepSeek Harness.app** into **Applications**.
 3. Open the app from Applications. If macOS blocks this unsigned community app, verify the release source and checksum, then use the system’s per-app approval in **System Settings → Privacy & Security**. Do not disable Gatekeeper globally.
 
@@ -71,7 +71,7 @@ The [plugin directory](plugins/README.md) groups everyday plugins and platform-s
 
 Plugins release and install separately. Private projects require repository access; personal settings, sessions, memory and learning data remain in their respective runtime environments.
 
-The [source catalog](plugins/catalog.json) includes historical projects. We verified loading the 11 recommended public plugins on isolated rc.3 and rc.4 Intel Mac desktop hosts. See the [install manifest](plugins/install-set.json) and [installation prompt](plugins/README.md#install-recommended-plugins).
+The [source catalog](plugins/catalog.json) includes historical projects. We verified loading the 11 recommended public plugins on isolated 0.3.0-rc.3 and 0.3.0-rc.4 Intel Mac desktop hosts. See the [install manifest](plugins/install-set.json) and [installation prompt](plugins/README.md#install-recommended-plugins).
 
 ## Common questions
 

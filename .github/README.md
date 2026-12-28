@@ -7,7 +7,7 @@
 <p>在一个桌面工作区里使用模型、文件、工具与可选插件。</p>
 
 <p>
-  <a href="https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.1-rc.5.20261030.1"><img src="https://img.shields.io/badge/Release-desktop--v0.2.1--rc.5.20261030.1-4D6BFE?style=flat-square" alt="Release: desktop-v0.2.1-rc.5.20261030.1"></a>
+  <a href="https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.4.0-rc.1.intel.1"><img src="https://img.shields.io/badge/Release-desktop--v0.4.0--rc.1.intel.1-4D6BFE?style=flat-square" alt="Release: desktop-v0.4.0-rc.1.intel.1"></a>
   <a href="https://github.com/Missher12/Missher-DeepseekHarness-Desktop"><img src="https://img.shields.io/badge/%E6%96%87%E6%A1%A3-%E4%B8%AD%E6%96%87-4D6BFE?style=flat-square" alt="文档: 中文"></a>
   <a href="https://github.com/Missher12/Missher-DeepseekHarness-Desktop/blob/main/LICENSE"><img src="https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF-MIT-6B7280?style=flat-square" alt="许可: MIT"></a>
 </p>
@@ -17,6 +17,12 @@
 </div>
 
 ---
+
+## Intel Mac 桌面版 0.4.0-rc.1
+
+[下载 ZIP](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/download/desktop-v0.4.0-rc.1.intel.1/deepseek-harness-0.4.0-rc.1-mac-x64-github-updates-unsigned.zip) · [预发布说明和校验文件](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.4.0-rc.1.intel.1) · [安装和构建方法](../distribution/macos/intel-040rc1/README.zh.md)
+
+支持 macOS 13 及以上。0.3.0-rc.4 应用内更新版可在「检查更新」中下载安装。此社区构建未经 Apple 公证。插件单独安装，升级前请逐个核对对 0.4.0-rc.1 的支持。
 
 ## 推荐插件，一次装齐
 
