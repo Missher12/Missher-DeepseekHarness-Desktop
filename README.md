@@ -24,11 +24,11 @@ Choose **Intel Mac** for a Mac with an Intel processor, and **Ubuntu x64** for a
 
 | Computer / 电脑 | Download / 下载 | Requirements |
 | --- | --- | --- |
-| **Intel Mac** | [0.4.0-rc.1 in-app updates ZIP](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/download/desktop-v0.4.0-rc.1.intel.1/deepseek-harness-0.4.0-rc.1-mac-x64-github-updates-unsigned.zip) · [Prerelease and checksums](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.4.0-rc.1.intel.1) | macOS 13+ x64, community build |
+| **Intel Mac** | [0.4.0-rc.2 in-app updates ZIP](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/download/desktop-v0.4.0-rc.2.intel.1/deepseek-harness-0.4.0-rc.2-mac-x64-github-updates-unsigned.zip) · [Prerelease and checksums](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.4.0-rc.2.intel.1) | macOS 13+ x64, community build |
 | **Ubuntu x64** | [DEB 安装包（推荐）](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/download/desktop-v0.2.1-alpha.2.20261014.1/deepseek-harness-0.2.1-alpha.2.20261014.1-linux-x64-unsigned.deb) · [Release notes / 版本说明](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.1-alpha.2.20261014.1) | Ubuntu 24.04 x64 |
 | **Ubuntu x64, portable** | [AppImage](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/download/desktop-v0.2.1-alpha.2.20261014.1/deepseek-harness-0.2.1-alpha.2.20261014.1-linux-x64-unsigned.AppImage) | Built; separate AppImage launch not qualified |
 
-The Intel build uses the upstream interface. From the 0.3.0-rc.4 in-app edition, choose **DeepSeek Harness → Check for Updates… → Update and restart**. Check plugin compatibility first. The app verifies the signed manifest and ZIP, then waits for idle before restarting. See [build and update instructions](distribution/macos/intel-040rc1/README.md). The Ubuntu downloads and [seven-plugin set](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.1-alpha.2.20261014.1) remain historical releases; use the independent projects in the [plugin directory](plugins/README.md) for plugin updates.
+The Intel build uses the upstream interface. From the 0.4.0-rc.1 or 0.3.0-rc.4 in-app edition, choose **DeepSeek Harness → Check for Updates… → Update and restart**. Check plugin compatibility first. The app verifies the signed manifest and ZIP, then waits for idle before restarting. See [build and update instructions](distribution/macos/intel-040rc2/README.md). The Ubuntu downloads and [seven-plugin set](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.1-alpha.2.20261014.1) remain historical releases; use the independent projects in the [plugin directory](plugins/README.md) for plugin updates.
 
 For that historical release, the Ubuntu DEB has passed installation and desktop startup checks. The Intel Mac DMG has passed native packaging, integrity, isolated workspace and actual renderer checks. [Verification details](https://github.com/Missher12/Missher-DeepseekHarness-Desktop/releases/tag/desktop-v0.2.1-alpha.2.20261014.1) describe the exact scope; these checks do not qualify every model or plugin workflow. Desktop and plugin packages must each be installed on the target computer.
 
@@ -36,7 +36,7 @@ Each release includes SHA-256 checksums and its validation scope. [All releases]
 
 ### Install on Intel Mac
 
-1. Back up your data and check that your plugins support 0.4.0-rc.1. Use manual installation for a first install or an older alerts-only build. Requires an Intel Mac with macOS 13 or later.
+1. Back up your data and check that your plugins support 0.4.0-rc.2. Use manual installation for a first install or an older alerts-only build. Requires an Intel Mac with macOS 13 or later.
 2. Verify and extract the ZIP. Wait for tasks and scheduled reminders to finish, quit DSH normally and retain a backup of the old app. Drag **DeepSeek Harness.app** into **Applications**.
 3. Open the app from Applications. If macOS blocks this unsigned community app, verify the release source and checksum, then use the system’s per-app approval in **System Settings → Privacy & Security**. Do not disable Gatekeeper globally.
 
